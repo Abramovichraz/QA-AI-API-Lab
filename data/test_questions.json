@@ -1,0 +1,32 @@
+[
+  {
+    "question": "What is AI?",
+    "expected_keywords": ["intelligence", "systems", "reasoning"],
+    "expected_sources": ["ai", "mock"]
+  },
+  {
+    "question": "What is machine learning?",
+    "expected_keywords": ["learning", "models", "data"],
+    "expected_sources": ["ai", "mock"]
+  },
+  {
+    "question": "What is API testing?",
+    "expected_keywords": ["api", "testing", "response"],
+    "expected_sources": ["ai", "mock"]
+  },
+  {
+    "question": "What is test automation?",
+    "expected_keywords": ["automation", "repeatable", "regressions"],
+    "expected_sources": ["ai", "mock"]
+  },
+  {
+    "question": "What is CI/CD?",
+    "expected_keywords": ["continuous", "testing", "releasing"],
+    "expected_sources": ["ai", "mock"]
+  },
+  {
+    "question": "How does exploratory testing help teams?",
+    "expected_keywords": ["testing", "topic", "fallback"],
+    "expected_sources": ["ai", "mock_generated"]
+  }
+]
